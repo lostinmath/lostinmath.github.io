@@ -1,25 +1,15 @@
-# Mathematical Research Portfolio
+# Margarita Piscenco | Machine learning and optimization
 
-Exploring mathematical problems without obvious commercial applications.
+[Portfolio website](https://lostinmath.github.io/)
 
-## Live Site
+I study how learning algorithms make decisions and how to design experiments that let me tell whether a change helped.
 
-**[View Portfolio →](https://lostinmath.github.io/)**
+## Selected projects
 
-## Focus Areas
-
-- **Optimization Problems** - Working through non-convex optimization challenges
-- **Machine Learning Experiments** - Reinforcement learning and computer vision projects
-- **Personal Research** - Mathematical approaches driven by curiosity rather than commercial value
-
-## Current Projects
-
-- **Non-Convex Optimization** - Working through optimization problems without clean solutions
-- **RL Distillation** - Making smaller RL models learn from bigger ones
-
-Open to collaboration on similar problems.
-
----
+| Project | Question | What to look at |
+| --- | --- | --- |
+| [Teacher-guided reinforcement learning](https://github.com/lostinmath/distillation_in_rl) | When should a student policy take over from its teacher? | A reward-based switching rule, configurable experiments, and comparisons with fixed schedules and independent learning. |
+| [Consensus-based optimization](https://github.com/lostinmath/non_conv_optimization) | How can a population of particles search a non-convex objective without gradients? | The relationship between the consensus estimate and the update of each particle. |
 
 <details>
 <summary>🔧 Development Setup</summary>
